@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+
+:root {
+  --max-width: 900px;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --bg: #f8fafc;
+}
+
+html,body,#root {
+  height: 100%;
+  margin: 0;
+  background: var(--bg);
+  color: #0f172a;
+  font-family: "Story Script";
+  font-weight: 400;
+  font-style: normal;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 24px auto;
+  padding: 16px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(2,6,23,0.06);
+}
+
+header h1 {
+  margin: 0 0 12px 0;
+}
+
+.searchbar {
+  margin-bottom: 12px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e6e9ef;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.info {
+  margin: 12px 0;
+  color: var(--muted);
+}
+
+.error {
+  margin: 12px 0;
+  color: #b91c1c;
+}
+
+.anime-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.anime-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #eef2f6;
+}
+
+.anime-thumb {
+  border-radius: 6px;
+  object-fit: cover;
+  width: 90px;
+  height: 125px;
+  background: #f3f4f6;
+}
+
+.anime-meta {
+  flex: 1;
+}
+
+.anime-title {
+  display: inline-block;
+  margin-bottom: 6px;
+  color: var(--accent);
+  text-decoration: none;
+  font-family: "Handlee", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.anime-title:hover {
+  text-decoration: underline;
+}
+
+.anime-synopsis {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  max-height: 3.6em;
+  overflow: hidden;
+}
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ef;
+  background: white;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.detail-top {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.detail-image {
+  width: 240px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.detail-meta p {
+  margin: 6px 0;
+  color: var(--muted);
+}
+
+.synopsis {
+  margin-top: 16px;
+}
+.header-Title{
+  text-align: center;
+}
